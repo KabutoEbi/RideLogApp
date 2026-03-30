@@ -1,16 +1,12 @@
 # ride_log_app
 
-A new Flutter project.
+自転車やランニングなどの走行記録を簡単に管理できるFlutter製アプリです．
 
-## Getting Started
+## 主な機能
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 走行距離・開始/終了日時の記録
+- 入力バリデーション（距離・日時）
+- ローカルストレージ（Hive使用）
+- 年ごとの走行履歴表示
+- モダンなUI（黒背景・白文字の角丸ボタン）
+- 走行ログの削除機能
