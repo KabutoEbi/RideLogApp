@@ -73,7 +73,7 @@ class _AddPageState extends State<AddPage> {
         : DateFormat('yyyy/MM/dd HH:mm').format(_endDateTime!);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Add Ride Log')),
+      appBar: AppBar(title: const Text('走行データを追加')),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Column(
