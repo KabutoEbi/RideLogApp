@@ -1,4 +1,4 @@
-package com.example.ride_log_app
+package com.kabutoebi.ride_log_app
 
 import io.flutter.embedding.android.FlutterActivity
 
